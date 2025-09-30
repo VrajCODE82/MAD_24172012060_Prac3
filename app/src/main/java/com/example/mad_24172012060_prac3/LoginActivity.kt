@@ -20,7 +20,7 @@ class LoginActivity : AppCompatActivity() {
         }
         val singupbtn = findViewById<TextView>(R.id.Text_5)
         singupbtn.setOnClickListener {
-            val intent = Intent(this, Register::class.java)
+            val intent = Intent(this, RegisterActivity::class.java)
             startActivity(intent)
         }
     }
